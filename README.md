@@ -30,7 +30,7 @@ get_pos_description(pos_code="11")
 
 These two tools handle the most common daily billing question: *"What does this denial code mean and what do I do next?"* They're free so you can try them without commitment.
 
-For the full 10-tool suite — claim line validation, LCD/NCD coverage check, NPI verification, timely filing calculator, modifier combination analysis, and full denial triage with pre-written appeal language — see the **[RCM Billing MCP Full Suite](https://mcp-marketplace.io)** ($29/mo).
+For the full 10-tool suite — claim line validation, LCD/NCD coverage check, NPI verification, timely filing calculator, modifier combination analysis, and full denial triage with pre-written appeal language — see the **[RCM Billing MCP Full Suite](https://mcp-marketplace.io/server/rcm-billing-mcp)** ($29/mo).
 
 ## Deploy (Railway)
 
